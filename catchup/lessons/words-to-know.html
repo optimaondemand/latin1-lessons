@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Latin 1 &mdash; Words you will keep meeting</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #2A9D5C; color: #fff; border-color: #2A9D5C; }
+    .widget-options button.incorrect { background: #C0392B; color: #fff; border-color: #C0392B; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+    .reveal-btn { background: #0E1C42; color:#fff; border:none; border-radius:6px; padding:8px 14px; font-size:14px; cursor:pointer; font-family:inherit; }
+    .reveal-body { display:none; margin-top:10px; background:#fff; border-left:3px solid #2A9D5C; padding:10px 14px; border-radius:4px; font-size:15px; color:#1a2340; }
+    .reveal-body.show { display:block; }
+    .pill-time { display: inline-block; background: #C7922C; color: #fff; font-size: 12px; border-radius: 12px; padding: 2px 10px; margin-left: 8px; vertical-align: middle; }
+    .opt-strip { background: #FDF7E9; border: 1px dashed #C7922C; border-radius: 8px; padding: 14px 18px; margin-top: 14px; }
+    .opt-strip .lbl { font-size: 11px; color: #9a7b1e; letter-spacing: 0.4px; margin-bottom: 6px; }
+    .markdone { background: #EAF6EE; border: 1px solid #2A9D5C; border-left: 5px solid #2A9D5C; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; }
+    .markdone .lbl { font-size: 11px; color: #1A6B3D; letter-spacing: 0.4px; margin-bottom: 6px; }
+    .gtable { width:100%; border-collapse:collapse; font-size:15px; margin:12px 0; }
+    .gtable th { background:#0E1C42; color:#fff; text-align:left; padding:8px 12px; font-size:13px; }
+    .gtable td { padding:8px 12px; border-bottom:1px solid #D0D9E8; }
+    .gtable tr:nth-child(even) td { background:#F4F9FC; }
+    .ending { color:#C0392B; font-weight:700; }
+    .lat { font-style:italic; color:#0E1C42; }
+    .parse { font-size:14px; color:#6b7a99; line-height:1.5; margin:2px 0 0; }
+    .sentence { border:1px solid #D0D9E8; border-radius:8px; padding:10px 14px; margin:8px 0; }
+    .sentence .s-lat { font-style:italic; color:#0E1C42; font-size:17px; }
+    .contrast { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:14px 0; }
+    .contrast .col { border:1px solid #D0D9E8; border-radius:8px; padding:14px 16px; }
+    .contrast .col.a { border-top:3px solid #0E1C42; }
+    .contrast .col.b { border-top:3px solid #C7922C; }
+    .contrast h4 { margin:0 0 8px; color:#0E1C42; font-size:16px; }
+    .culture-box { background:#FBF4EE; border:1px solid #E4C9A8; border-left:5px solid #C7922C; border-radius:8px; padding:16px 20px; margin:18px 0; }
+    .culture-box .lbl { font-size:11px; color:#9a7b1e; letter-spacing:.4px; margin-bottom:8px; }
+    .etym-box { background:#EEF6F1; border:1px solid #BFE0CC; border-left:5px solid #2A9D5C; border-radius:8px; padding:14px 18px; margin:16px 0; }
+    .etym-box .lbl { font-size:11px; color:#1A6B3D; letter-spacing:.4px; margin-bottom:6px; }
+    .virtue-box { background:#F1EBF6; border:1px solid #D4C2E4; border-left:5px solid #5A2A82; border-radius:8px; padding:14px 18px; margin:18px 0; }
+    .virtue-box .lbl { font-size:11px; color:#5A2A82; letter-spacing:.4px; margin-bottom:6px; }
+    @media(max-width:640px){ .contrast{grid-template-columns:1fr;} }
+    .roma { display:flex; height:6px; width:100%; border-bottom:1px solid #D0D9E8; }
+    .roma i { display:block; }
+    .roma .p { flex:2; background:#5A2A82; }
+    .roma .g { flex:1; background:#C7922C; }
+    .sol { color:#C79A1E; font-style:normal; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<div data-ra-skip style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">LATIN 1 <span style="font-size:22px;">&#127963;&#65039;</span></div>
+</div>
+<div class="roma" aria-hidden="true"><i class="p"></i><i class="g"></i><i class="p"></i></div>
+
+<div data-ra-skip style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 17px; color: #0e1c42;">Semester 1</div>
+        <div style="font-size: 12px; color: #666;">Study page</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 17px; color: #0e1c42;">Study page &middot; use any day</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Topic</div>
+        <div style="font-size: 17px; color: #0e1c42; font-style: italic;">Words you will keep meeting</div>
+    </div>
+    <div style="flex: 1; min-width: 140px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Aeneas &middot; Cicero</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+    <div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+        <div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">Study page</div>
+        <div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;"><span class="sol">&#9733;</span> Words you will keep meeting</div>
+        <div style="font-size: 16px; color: #666;">Reference &middot; come back to it any time</div>
+    </div>
+
+    <div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+        <p style="font-size:17px;color:#1a2340;line-height:1.65;margin:0 0 10px;">These everyday words turn up again and again in Latin stories &mdash; about Aeneas, about Cicero, about Rome. Your lessons teach the grammar; this page gives you the words. Each one comes with a real sentence from the Latin 1 course. The last column shows the module from which you can read the whole example.</p>
+        <p style="font-size:17px;color:#1a2340;line-height:1.65;margin:0 0 14px;">Write each word and its meaning once in your notes. When you meet one in a lesson or a checkpoint, come back here.</p>
+        <table style="width:100%;border-collapse:collapse;font-size:16px;">
+            <thead><tr style="background:#5A2A82;color:#fff;"><th style="text-align:left;padding:8px;">Word</th><th style="text-align:left;padding:8px;">Meaning</th><th style="text-align:left;padding:8px;">In a sentence</th><th style="text-align:left;padding:8px;">From</th></tr></thead>
+            <tbody><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">amor (m.)</span></td><td style="padding:8px;vertical-align:top;">love</td><td style="padding:8px;vertical-align:top;"><span class="lat">pietās et amor</span><div style="color:#6b7a99;font-size:14px;">duty and love &mdash; the two forces that pull at Aeneas in Carthage</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 5</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">fābula, fābulae (f.)</span></td><td style="padding:8px;vertical-align:top;">story</td><td style="padding:8px;vertical-align:top;"><span class="lat">Puellae fābulam narrant.</span><div style="color:#6b7a99;font-size:14px;">The girls tell a story.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 5</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">Rōmānī (m. pl.)</span></td><td style="padding:8px;vertical-align:top;">the Romans</td><td style="padding:8px;vertical-align:top;"><span class="lat">Rōmānī glōriam amant.</span><div style="color:#6b7a99;font-size:14px;">The Romans love glory.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 6</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">vir, virī (m.)</span></td><td style="padding:8px;vertical-align:top;">man</td><td style="padding:8px;vertical-align:top;"><span class="lat">Populus virum videt.</span><div style="color:#6b7a99;font-size:14px;">The people see the man.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">populus, populī (m.)</span></td><td style="padding:8px;vertical-align:top;">the people</td><td style="padding:8px;vertical-align:top;"><span class="lat">Vir in forō populum monet.</span><div style="color:#6b7a99;font-size:14px;">The man advises the people in the Forum.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">forum, forī (n.)</span></td><td style="padding:8px;vertical-align:top;">forum, public square; the Forum in Rome</td><td style="padding:8px;vertical-align:top;"><span class="lat">Vir in forō populum monet.</span><div style="color:#6b7a99;font-size:14px;">The man advises the people in the Forum.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">perīculum, perīculī (n.)</span></td><td style="padding:8px;vertical-align:top;">danger</td><td style="padding:8px;vertical-align:top;"><span class="lat">Rōmānī perīculum timent.</span><div style="color:#6b7a99;font-size:14px;">The Romans fear danger.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">magister, magistrī (m.)</span></td><td style="padding:8px;vertical-align:top;">teacher</td><td style="padding:8px;vertical-align:top;"><span class="lat">Magister discipulōs monet.</span><div style="color:#6b7a99;font-size:14px;">The teacher advises the students.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">discipulus, discipulī (m.)</span></td><td style="padding:8px;vertical-align:top;">student</td><td style="padding:8px;vertical-align:top;"><span class="lat">Discipulī magistrum vident.</span><div style="color:#6b7a99;font-size:14px;">The students see the teacher.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 9</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">verbum, verbī (n.)</span></td><td style="padding:8px;vertical-align:top;">word</td><td style="padding:8px;vertical-align:top;"><span class="lat">Cicerō verba scrībit.</span><div style="color:#6b7a99;font-size:14px;">Cicero writes words.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 10</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">epistula, epistulae (f.)</span></td><td style="padding:8px;vertical-align:top;">letter</td><td style="padding:8px;vertical-align:top;"><span class="lat">Rōmānī epistulam mittunt.</span><div style="color:#6b7a99;font-size:14px;">The Romans send a letter.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 10</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">fātum, fātī (n.)</span></td><td style="padding:8px;vertical-align:top;">fate, destiny</td><td style="padding:8px;vertical-align:top;"><span class="lat">Sed fātum Aenēam vocāvit.</span><div style="color:#6b7a99;font-size:14px;">But fate called Aeneas.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 11</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">sed</span></td><td style="padding:8px;vertical-align:top;">but</td><td style="padding:8px;vertical-align:top;"><span class="lat">Sed fātum Aenēam vocāvit.</span><div style="color:#6b7a99;font-size:14px;">But fate called Aeneas.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 11</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">nunc</span></td><td style="padding:8px;vertical-align:top;">now</td><td style="padding:8px;vertical-align:top;"><span class="lat">Nunc Rōmānī Aenēam laudant.</span><div style="color:#6b7a99;font-size:14px;">Now the Romans praise Aeneas.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 11</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">liber, librī (m.)</span></td><td style="padding:8px;vertical-align:top;">book</td><td style="padding:8px;vertical-align:top;"><span class="lat">Cicerō librum scrīpsit.</span><div style="color:#6b7a99;font-size:14px;">Cicero wrote a book.</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 13</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">hodiē</span></td><td style="padding:8px;vertical-align:top;">today</td><td style="padding:8px;vertical-align:top;"><span class="lat">Hodiē Cicerō in Forō dīcit.</span><div style="color:#6b7a99;font-size:14px;">Today Cicero speaks in the Forum. (present tense)</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 13</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">herī</span></td><td style="padding:8px;vertical-align:top;">yesterday</td><td style="padding:8px;vertical-align:top;"><span class="lat">Herī Cicerō in Rōstrīs dīxit.</span><div style="color:#6b7a99;font-size:14px;">Yesterday Cicero spoke on the Rostra. (perfect tense)</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 13</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">virtūs (f.)</span></td><td style="padding:8px;vertical-align:top;">courage, excellence</td><td style="padding:8px;vertical-align:top;"><span class="lat">virtūs Rōmāna</span><div style="color:#6b7a99;font-size:14px;">Roman courage &mdash; the virtue Cicero showed when he spoke the truth to power</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 14</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">spectō, spectāre</span></td><td style="padding:8px;vertical-align:top;">to watch, look at</td><td style="padding:8px;vertical-align:top;"><span class="lat">Intrā et spectā!</span><div style="color:#6b7a99;font-size:14px;">Enter and look!</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 16</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">intrō, intrāre</span></td><td style="padding:8px;vertical-align:top;">to enter</td><td style="padding:8px;vertical-align:top;"><span class="lat">Intrā et spectā!</span><div style="color:#6b7a99;font-size:14px;">Enter and look!</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 16</td></tr><tr style="border-top:1px solid #E3E8F1;"><td style="padding:8px;vertical-align:top;"><span class="lat">hospes (m.)</span></td><td style="padding:8px;vertical-align:top;">guest, visitor</td><td style="padding:8px;vertical-align:top;"><span class="lat">Salvē, hospes!</span><div style="color:#6b7a99;font-size:14px;">Greetings, guest!</div></td><td style="white-space:nowrap;color:#6b7a99;">Module 16</td></tr></tbody>
+        </table>
+    </div>
+
+</div>
+</div>
+<script defer src="../../shared/read-aloud/read-aloud.js"></script>
+</body>
+</html>
