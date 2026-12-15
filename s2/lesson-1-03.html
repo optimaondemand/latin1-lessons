@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson 1.03 · Exercitus Caesaris · Latin 1</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"><style>
+:root{--x-accent:var(--terra,#9c3b22);--x-accent2:var(--teal,#2f5f6b);--x-gold:var(--accent2,#b8892c);--x-band:var(--leather,#4a2a1a);--x-bandink:var(--bandtxt,#f3e6cc);--x-pagebg:var(--pagebg,#e6dcc6);--x-display:var(--display,var(--serif));--hand:'Caveat','Segoe Print',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:var(--x-pagebg);font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1060px;margin:0 auto;background:var(--paper);box-shadow:0 0 0 1px var(--rule),0 8px 30px rgba(40,25,10,.18)}
+.band{background:var(--x-band);color:var(--x-bandink);display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px solid var(--x-gold)}
+.band img{width:38px;height:38px;border-radius:50%;background:#fff}.band b{display:block;font-size:15px}
+.band small{display:block;font-size:12px;opacity:.85;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.95}
+.band .where a{color:var(--x-bandink)}
+.hero{position:relative}.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:none}
+.hero.noimg{height:120px;background:linear-gradient(120deg,var(--x-accent),var(--x-band))}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-top:5px solid var(--x-accent);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(40,25,10,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--x-accent);font-weight:bold}
+.titlecard h1{font-family:var(--x-display);font-size:42px;line-height:1.12;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--muted);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--x-display);font-size:28px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--x-display);font-size:26px;color:var(--x-accent);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}.card p{margin:8px 0}
+.wash{border-left:5px solid var(--x-accent2)}.culture{border-left:5px solid var(--x-accent)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px}
+ul.goals{margin:6px 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--muted);margin-left:8px;vertical-align:middle}
+.la{font-family:var(--serif);font-size:1.08em}
+/* guide box (character chosen per course; text-only until the art exists) */
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--x-accent2);border-radius:6px;padding:16px 18px}
+.lnote .face{flex:0 0 84px;height:84px;border-radius:50%;background:var(--paper);border:3px solid var(--x-gold);display:flex;align-items:center;justify-content:center;font-size:40px}
+.lnote .face img{width:100%;height:100%;border-radius:50%;object-fit:cover}.lnote .face.fig{flex:0 0 auto;height:auto;width:auto;border:none;background:none;border-radius:0}.lnote .face.fig img{height:200px;width:auto;border-radius:0;object-fit:contain}
+.lnote .who{font-family:var(--hand);font-size:25px;color:var(--x-accent2);display:block;line-height:1}
+.lnote h3{font-family:var(--x-display);font-size:22px;margin:2px 0 8px}
+/* big tables (paradigms) */
+table.para{border-collapse:collapse;font-size:21px;margin:10px 0;background:#fff;min-width:60%}
+table.para th{background:var(--paper);color:var(--x-accent2);font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;text-align:left;border-bottom:2px solid var(--rule)}
+table.para td{padding:9px 14px;border-bottom:1px solid #eadfc4}
+table.para td:first-child{color:var(--muted);font-size:17px}
+table.para b{color:var(--x-accent)}
+.tcap{font-family:var(--serif);font-weight:bold;font-size:19px;margin:16px 0 0}
+/* checks */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-accent2);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer;text-align:left}
+.widget-options button:hover{border-color:var(--x-accent2)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+/* typed answers (macrons never required) */
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}ol.typed li{margin:8px 0}
+.tbox{width:190px;max-width:100%;font:inherit;font-size:19px;padding:3px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px}
+.sw .sbox{display:block;width:100%;max-width:640px;margin:6px 0;font:inherit;font-size:18px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px}
+.sfb{font-size:16px;margin:4px 0}.sfb.ok{color:#1A6B3D;font-weight:bold}.sfb.no{color:#8a2d14}.smodel{display:none;background:#f4f1e8;border-left:4px solid var(--x-accent2);padding:6px 10px;margin:4px 0 10px;font-size:16px}.smodel.show{display:block}
+.ppw{font:inherit;font-size:19px;font-weight:bold;background:#fff8e6;border:2px solid var(--x-gold);border-radius:8px;padding:2px 10px;cursor:pointer;margin-left:4px}
+.ppbox{display:none;margin:8px 0 12px;padding:10px 12px;background:#fffdf7;border:1px solid var(--rule);border-radius:8px}.pp.open .ppbox{display:block}
+.pg{margin:4px 0}.pgl{display:inline-block;min-width:110px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pb{font:inherit;font-size:15px;margin:2px 4px 2px 0;padding:3px 10px;border:1px solid var(--rule);border-radius:999px;background:#fff;cursor:pointer}
+.pb.sel{background:var(--x-accent2);color:#fff;border-color:var(--x-accent2)}.pg.good .pb.sel{background:#1A6B3D;border-color:#1A6B3D}.pg.bad .pb.sel{background:#a0301e;border-color:#a0301e}
+.fc-note{font-size:17px;margin:4px 0 10px}.fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:8px 0 14px}
+.fc{perspective:1000px;cursor:pointer;outline:none}.fc-in{position:relative;min-height:340px;transition:transform .5s;transform-style:preserve-3d}
+.fc.flipped .fc-in{transform:rotateY(180deg)}.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center}
+.fc-front{background:var(--paper2,#f7efdc);border:1px solid var(--rule);border-top:5px solid var(--x-gold)}.fc-back{background:#fffdf7;border:2px solid var(--x-accent2);transform:rotateY(180deg);justify-content:flex-start;gap:6px}
+.fc-la{font-size:24px;font-weight:bold;color:var(--ink,#2b2218)}.fc-kind{font-size:15px;color:#5a4a36;margin-top:4px}.fc-hint{font-size:13px;color:#7a6a56;margin-top:14px}
+.fc-art{width:240px;height:180px;object-fit:cover;border-radius:4px;border:3px solid var(--x-gold);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.fc-en{font-size:26px;font-weight:800;color:#1f170f;line-height:1.15;margin:4px 0 2px}.fc-warn{display:block;margin-top:10px;font-size:14.5px;line-height:1.35;background:#fff3cd;border:1px solid #c7922c;border-radius:6px;padding:6px 8px;color:#3a2a1a}
+.fc-credit{font-size:9.5px;line-height:1.2;max-height:36px;overflow:hidden;opacity:.85;color:#5a4a36;font-style:italic}
+.fc:focus-visible .fc-front{box-shadow:0 0 0 3px var(--x-gold)}
+.portrait{float:right;width:210px;margin:0 0 12px 18px;background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:8px;font-size:14px;line-height:1.35}
+.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:2px solid var(--x-gold)}.portrait .pcred{display:block;font-size:11px;color:#5a4a36;font-style:italic;margin-top:4px}
+@media (max-width:700px){.portrait{float:none;margin:0 auto 12px}}
+.tchk{font:inherit;font-size:14px;margin-left:6px;background:var(--x-accent2);color:#fff;border:0;border-radius:6px;padding:5px 10px;cursor:pointer}
+.tfb{display:block;font-size:16px;line-height:1.45;margin:2px 0 0}.tfb.ok{color:#1A6B3D}.tfb.no{color:#a0301e}
+.wbox{display:block;width:100%;min-height:70px;font:inherit;font-size:18px;padding:8px 10px;border:1px solid #9aa6b2;border-radius:6px;margin:6px 0}
+.reveal-btn{background:var(--x-band);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit;margin-top:6px}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}.reveal-body.show{display:block}
+blockquote.reading{margin:12px 0;padding:14px 20px;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--x-gold);border-radius:6px;font-size:20px;line-height:1.75}
+.sbs .story table.para{font-size:16px!important}.sbs .story table.para th,.sbs .story table.para td{padding:5px 7px!important;letter-spacing:0}.sbs .story table.para th{font-size:12px}
+.sbs .story blockquote.reading{padding:8px 12px;font-size:18px;line-height:1.6}.blank{display:inline-block;min-width:80px;border-bottom:2px solid #5a4a36}
+/* matching */
+table.match{border-collapse:collapse;width:100%;font-size:18px;background:#fff}
+table.match td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.match select{font:inherit;font-size:16px;width:100%;max-width:520px;padding:3px}
+table.match td.r{width:44px;font-weight:900;font-size:20px}
+/* forms panel */
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--x-accent2);color:var(--x-accent2);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--x-accent2);border-radius:6px;padding:12px 16px}
+.forms-panel.show{display:block}
+/* side by side (David 2026-12-11 STANDING): text in a sticky column beside the questions */
+.sbs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;align-items:start}
+.sbs .story{position:sticky;top:10px;max-height:85vh;overflow:auto;background:#fffdf7;border:1px solid var(--rule);border-left:5px solid var(--x-accent);border-radius:6px;padding:12px 16px;font-size:18px;line-height:1.55}
+.sbs .story h4{margin:0 0 6px;font:800 12px "Segoe UI",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--x-accent)}
+@media (max-width:820px){.sbs{grid-template-columns:1fr}.sbs .story{position:static;max-height:none}}
+/* word key */
+.wkey{background:#fffdf7;border:1px dashed var(--x-gold);border-radius:8px;padding:10px 14px;margin:12px 0}
+.wkey .t{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:bold}
+.wkey .note{font-size:14px;color:var(--muted);font-style:italic;margin:2px 0 6px}
+.wkey .chips{display:flex;flex-wrap:wrap;gap:8px}.wkey .chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:17px}
+.wkey .chips b{font-family:var(--serif)}
+.wkey a{font-size:14px}
+/* text hunt guidance */
+.hunt{background:#fff8e6;border:2px solid #e0b64a;border-radius:10px;padding:10px 14px;margin:10px 0;font-size:17px}
+.hunt b{color:var(--x-accent)}
+/* derivatives */
+ul.der{padding-left:20px}ul.der li{margin:6px 0}ul.der b{font-family:var(--serif);font-size:19px;color:var(--x-accent)}
+/* assessments + before you leave */
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--x-accent);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--x-display);font-size:24px;margin:0 0 6px}
+.canvas-where{margin:10px 0 0;padding:10px 14px;background:#eef6f6;border:2px solid var(--x-accent2);border-radius:8px;font-size:17px;line-height:1.5}
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px}
+.leave h3{font-size:27px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px}
+.audio-slot{display:inline-block;font-size:12px;color:var(--muted);border:1px dashed var(--rule);border-radius:999px;padding:0 8px;margin-left:6px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+</style></head>
+<body>
+<div class="page">
+<div class="band"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Latin 1 · Semester 2<br>Module 1: Exercitus Caesaris · Lesson 1.03</span></div>
+<div class="hero"><img class="paint" src="img/card-3.jpg" alt="A work of art from the time of the Roman kings"></div>
+<div class="titlecard"><div class="kick">Module 1 · Lesson 1.03 of 1.08</div><h1>Verbs, Pronouns, and Commands: The Road to Gaul</h1><div class="sub">How did Caesar's world move from the Senate house in Rome to the battlefields of Gaul, and which verb forms do we need to tell that story?</div></div>
+<div class="info"><div><span class="l">Lesson</span><span class="v">3 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">Semester 1 Review and the 4th Declension</span></div></div>
+<main data-readaloud-root data-ra-lang="en">
+<section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Review esse and the 1st, 2nd, and 3rd conjugations in the present and perfect, personal pronouns, is/ea/id, the imperative, and the vocative; then read Caesar's own opening description of Gaul, adapted from the first chapter of his war commentaries.</p></section>
+<section class="card "><span class="kick">Memoria</span><h2><span class="num">I</span>Memory work</h2><div class="lnote"><div class="face fig"><img src="img/luca/luca-hola.png" alt="Luca"></div><div><span class="who">Luca explains</span><h3>Learn these tables</h3><p>Write out each paradigm until you can produce it from memory. Notice that the perfect endings are the same for every verb, including esse.</p><div class="tcap">The Verb esse (to be): present and perfect</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>sum (I am) / fuī (I was)</td><td>sumus (we are) / fuimus (we were)</td></tr><tr><td>2nd</td><td>es (you are) / fuistī (you were)</td><td>estis (you all are) / fuistis (you all were)</td></tr><tr><td>3rd</td><td>est (he, she, it is) / fuit (he, she, it was)</td><td>sunt (they are) / fuērunt (they were)</td></tr></table></div><div class="tcap">The 1st Conjugation, present: portō, portāre, portāvī (to carry)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>portō</td><td>portāmus</td></tr><tr><td>2nd</td><td>portās</td><td>portātis</td></tr><tr><td>3rd</td><td>portat</td><td>portant</td></tr></table></div><div class="tcap">The 3rd Conjugation, present: dūcō, dūcere, dūxī (to lead)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>dūcō</td><td>dūcimus</td></tr><tr><td>2nd</td><td>dūcis</td><td>dūcitis</td></tr><tr><td>3rd</td><td>dūcit</td><td>dūcunt</td></tr></table></div><div class="tcap">The Perfect Tense: vincō, vincere, vīcī (to conquer)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>vīcī (I conquered)</td><td>vīcimus (we conquered)</td></tr><tr><td>2nd</td><td>vīcistī (you conquered)</td><td>vīcistis (you all conquered)</td></tr><tr><td>3rd</td><td>vīcit (he, she, it conquered)</td><td>vīcērunt (they conquered)</td></tr></table></div><div class="tcap">The Pronoun is, ea, id (he, she, it): nominative and accusative</div><div style="overflow-x:auto"><table class="para"><tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th></tr><tr><td>Nominative singular</td><td>is</td><td>ea</td><td>id</td></tr><tr><td>Accusative singular</td><td>eum</td><td>eam</td><td>id</td></tr><tr><td>Nominative plural</td><td>eī</td><td>eae</td><td>ea</td></tr><tr><td>Accusative plural</td><td>eōs</td><td>eās</td><td>ea</td></tr></table></div></div></div>
+<p>New vocabulary for this lesson:</p><p class="fc-note">👆 Click a card to flip it. Think of what it means before you flip, then check yourself. </p><div class="fc-grid"><div class="fc" tabindex="0" role="button" aria-label="Flash card: prōvincia, prōvinciae. Click to flip."><div class="fc-in"><div class="fc-face fc-front"><span class="fc-la">prōvincia, prōvinciae</span><span class="fc-kind">1st declension · feminine noun</span><span class="fc-hint">click to flip</span></div><div class="fc-face fc-back"><img class="fc-art" src="img/vocab/provincia.jpg" alt="A marble relief of a standing woman in a draped robe who represents a province" loading="lazy"><span class="fc-en">province, a territory ruled by Rome</span><span class="fc-credit">A Roman province shown as a woman, Temple of Hadrian, Rome, about 145 CE · Unknown author · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Rilievo_con_personificazione_di_provincia_2014-11-9-2.jpg" target="_blank" rel="noopener" onclick="event.stopPropagation()">source</a></span></div></div></div></div></section>
+<section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">II</span>Verbs: Present and Perfect</h2><p>Every Latin verb you know has a present stem and a perfect stem. The present stem comes from the infinitive: drop <i>-re</i> and you have <i>portā-</i>, <i>vidē-</i>, <i>dūc-</i>. The perfect stem comes from the third principal part: drop the <i>-ī</i> and you have <i>portāv-</i>, <i>vīd-</i>, <i>dūx-</i>.</p>
+<p>The present tense uses the endings <i>-ō (or -m), -s, -t, -mus, -tis, -nt</i>. In the 1st conjugation the stem vowel is <i>ā</i>; in the 2nd it is <i>ē</i>; in the 3rd conjugation a short connecting vowel shifts: <i>dūcō, dūcis, dūcit, dūcimus, dūcitis, dūcunt</i>. Remember the 3rd conjugation <i>-iō</i> verbs, <i>faciō</i> and <i>capiō</i>, which keep an <i>i</i> in the first person singular and the third person plural: <i>capiō, capiunt</i>.</p>
+<p>The perfect tense describes a completed action in the past, and its endings never change: <i>-ī, -istī, -it, -imus, -istis, -ērunt</i>. Here are the principal parts you will need most often this quarter. Notice how many of them describe the life of a general.</p>
+<ul><li><i>vincō, vincere, vīcī</i> (to conquer)</li><li><i>dūcō, dūcere, dūxī</i> (to lead)</li><li><i>mittō, mittere, mīsī</i> (to send)</li><li><i>capiō, capere, cēpī</i> (to take, seize)</li><li><i>faciō, facere, fēcī</i> (to make, do)</li><li><i>pugnō, pugnāre, pugnāvī</i> (to fight)</li><li><i>videō, vidēre, vīdī</i> (to see)</li><li><i>habeō, habēre, habuī</i> (to have, hold)</li><li><i>teneō, tenēre, tenuī</i> (to hold, keep)</li></ul>
+<p>Compare the present and perfect of one verb in the same sentence frame:</p>
+<ul><li><i>Caesar Gallōs vincit.</i> Caesar conquers the Gauls.</li><li><i>Caesar Gallōs vīcit.</i> Caesar conquered the Gauls.</li><li><i>Rōmānī prōvinciam tenent.</i> The Romans hold the province.</li><li><i>Rōmānī prōvinciam tenuērunt.</i> The Romans held the province.</li></ul>
+<p>The difference is small on the page, <i>vincit</i> against <i>vīcit</i>, <i>tenent</i> against <i>tenuērunt</i>, but it is the difference between a story still happening and a story already told.</p></section>
+<section class="card culture"><span class="kick">Grammatica et cultura</span><h2>Pronouns and Commands</h2><p>Personal pronouns let a writer avoid repeating names. In the 1st and 2nd persons you know the nominative and accusative: <i>ego, mē</i> (I, me); <i>tū, tē</i> (you); <i>nōs</i> (we, us); <i>vōs</i> (you all). Because the verb ending already shows the subject, a Latin writer adds <i>ego</i> or <i>tū</i> only for emphasis: <i>Ego tē vocō</i> means "I am the one calling you."</p>
+<p>For the third person, you know the nominative and accusative of <i>is, ea, id</i>. Choose the gender that matches the noun the pronoun replaces:</p>
+<ul><li><i>Cōnsul adest. Cīvēs eum laudant.</i> The consul is here. The citizens praise him. (<i>cōnsul</i> is masculine, so <i>eum</i>.)</li><li><i>Prōvincia magna est. Caesar eam tenet.</i> The province is large. Caesar holds it. (<i>prōvincia</i> is feminine, so <i>eam</i>. English says "it," but Latin follows the gender of the noun.)</li><li><i>Bellum longum est. Mīlitēs id timent.</i> The war is long. The soldiers fear it. (<i>bellum</i> is neuter, so <i>id</i>.)</li></ul>
+<p>Next, commands. The singular imperative is the present stem: <i>portā!</i> (carry!), <i>vidē!</i> (see!), <i>mitte!</i> (send!). The plural adds <i>-te</i>: <i>portāte!</i>, <i>vidēte!</i>, <i>mittite!</i> A negative command uses <i>nōlī</i> (to one person) or <i>nōlīte</i> (to more than one) with the infinitive: <i>Nōlīte timēre, mīlitēs!</i> "Do not be afraid, soldiers!"</p>
+<p>That last example shows the vocative, the case for calling someone by name. For most nouns the vocative is the same as the nominative (<i>mīlitēs!</i>, <i>rēgīna!</i>). Only 2nd declension nouns in <i>-us</i> change to <i>-e</i> (<i>Mārce!</i>, <i>amīce!</i>), and those in <i>-ius</i> change to <i>-ī</i> (<i>fīlī!</i>). A Roman general addressing his army used exactly these tools: the vocative to call his soldiers, the imperative to tell them what to do.</p></section>
+<section class="card "><span class="kick">Grammatica et cultura</span><h2>Rome in Crisis: The Senate, the First Triumvirate, and the Road to Gaul</h2><p>In Caesar's lifetime, the Roman Republic was under strain. Rome ruled lands all around the Mediterranean, but it was still governed by institutions designed for a city-state. Each conquered territory became a <b>prōvincia</b>, a province, governed by a Roman official who held <i>imperium</i> there. Governors could grow rich, and generals who won wars could become more popular than the Senate itself.</p>
+<p>Three men understood this better than anyone. Pompey (<i>Pompeius</i>) was Rome's most famous general, the man whose command Cicero had praised in a speech you met last semester. Crassus was the richest man in Rome. Caesar was the rising politician with the gift of winning crowds. Around 60 BCE these three made a private political alliance: each would use his influence to help the other two. Historians call it the <b>First Triumvirate</b>, from <i>trēs virī</i>, "three men," although the Romans never gave it an official name. The alliance helped Caesar win his consulship in 59 BCE.</p>
+<p>When his year as consul ended, Caesar was given command of three provinces for five years (later extended): Cisalpine Gaul (northern Italy), Illyricum (along the eastern shore of the Adriatic Sea), and Transalpine Gaul, the Roman province in what is now southern France. Beyond that province lay the rest of Gaul, a land of many independent peoples who were not under Roman rule. In 58 BCE one of those peoples, the Helvetii, began to move west, and Caesar used their migration as his reason to lead an army into Gaul. The war he began there lasted until about 50 BCE.</p>
+<p>Caesar wrote an account of those years called the <i>Commentāriī dē Bellō Gallicō</i>, the "Commentaries on the Gallic War." He wrote about himself in the third person, as <i>Caesar</i>, never as <i>ego</i>. The book was a report, a history, and also a piece of political persuasion: every sentence reminded readers in Rome how much Caesar had done for them.</p></section>
+<section class="card "><span class="kick">Exercitātiō</span><h2><span class="num">III</span>Build the Verb</h2><div class="sbs"><aside class="story"><h4>Your tables</h4><div class="tcap">The Verb esse (to be): present and perfect</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>sum (I am) / fuī (I was)</td><td>sumus (we are) / fuimus (we were)</td></tr><tr><td>2nd</td><td>es (you are) / fuistī (you were)</td><td>estis (you all are) / fuistis (you all were)</td></tr><tr><td>3rd</td><td>est (he, she, it is) / fuit (he, she, it was)</td><td>sunt (they are) / fuērunt (they were)</td></tr></table></div><div class="tcap">The 1st Conjugation, present: portō, portāre, portāvī (to carry)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>portō</td><td>portāmus</td></tr><tr><td>2nd</td><td>portās</td><td>portātis</td></tr><tr><td>3rd</td><td>portat</td><td>portant</td></tr></table></div><div class="tcap">The 3rd Conjugation, present: dūcō, dūcere, dūxī (to lead)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>dūcō</td><td>dūcimus</td></tr><tr><td>2nd</td><td>dūcis</td><td>dūcitis</td></tr><tr><td>3rd</td><td>dūcit</td><td>dūcunt</td></tr></table></div><div class="tcap">The Perfect Tense: vincō, vincere, vīcī (to conquer)</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>vīcī (I conquered)</td><td>vīcimus (we conquered)</td></tr><tr><td>2nd</td><td>vīcistī (you conquered)</td><td>vīcistis (you all conquered)</td></tr><tr><td>3rd</td><td>vīcit (he, she, it conquered)</td><td>vīcērunt (they conquered)</td></tr></table></div><div class="tcap">The Pronoun is, ea, id (he, she, it): nominative and accusative</div><div style="overflow-x:auto"><table class="para"><tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th></tr><tr><td>Nominative singular</td><td>is</td><td>ea</td><td>id</td></tr><tr><td>Accusative singular</td><td>eum</td><td>eam</td><td>id</td></tr><tr><td>Nominative plural</td><td>eī</td><td>eae</td><td>ea</td></tr><tr><td>Accusative plural</td><td>eōs</td><td>eās</td><td>ea</td></tr></table></div><div class="tcap">dūcere · present</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>dūcō</b></td><td><b>dūcimus</b></td></tr><tr><td>2nd</td><td><b>dūcis</b></td><td><b>dūcitis</b></td></tr><tr><td>3rd</td><td><b>dūcit</b></td><td><b>dūcunt</b></td></tr></table><div class="tcap">vincere · perfect</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>vīcī</b></td><td><b>vīcimus</b></td></tr><tr><td>2nd</td><td><b>vīcistī</b></td><td><b>vīcistis</b></td></tr><tr><td>3rd</td><td><b>vīcit</b></td><td><b>vīcērunt</b></td></tr></table><div class="tcap">esse · perfect</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>fuī</b></td><td><b>fuimus</b></td></tr><tr><td>2nd</td><td><b>fuistī</b></td><td><b>fuistis</b></td></tr><tr><td>3rd</td><td><b>fuit</b></td><td><b>fuērunt</b></td></tr></table><div class="tcap">habēre · present</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>habeō</b></td><td><b>habēmus</b></td></tr><tr><td>2nd</td><td><b>habēs</b></td><td><b>habētis</b></td></tr><tr><td>3rd</td><td><b>habet</b></td><td><b>habent</b></td></tr></table><div class="tcap">pugnāre · perfect</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>pugnāvī</b></td><td><b>pugnāvimus</b></td></tr><tr><td>2nd</td><td><b>pugnāvistī</b></td><td><b>pugnāvistis</b></td></tr><tr><td>3rd</td><td><b>pugnāvit</b></td><td><b>pugnāvērunt</b></td></tr></table><div class="tcap">capere · perfect</div><table class="para" style="font-size:17px;min-width:0"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td><b>cēpī</b></td><td><b>cēpimus</b></td></tr><tr><td>2nd</td><td><b>cēpistī</b></td><td><b>cēpistis</b></td></tr><tr><td>3rd</td><td><b>cēpit</b></td><td><b>cēpērunt</b></td></tr></table></aside><div class="qs"><p>Write the requested Latin verb form. Long marks are optional.</p><ol class="typed"><li><span class="prompt">Write the 3rd person plural present of dūcere.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;ducunt&quot;, &quot;dūcunt&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the 3rd person singular perfect of vincere.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;vicit&quot;, &quot;vīcit&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the 1st person plural perfect of esse.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;fuimus&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the 2nd person singular present of habēre.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;habes&quot;, &quot;habēs&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the 3rd person plural perfect of pugnāre.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;pugnaverunt&quot;, &quot;pugnāvērunt&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the singular imperative of mittere.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;mitte&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the plural imperative of pugnāre.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;pugnate&quot;, &quot;pugnāte&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li><li><span class="prompt">Write the 1st person singular perfect of capere.</span><input class="tbox" lang="la" spellcheck="false" autocomplete="off" autocapitalize="off" data-answers="[&quot;cepi&quot;, &quot;cēpī&quot;]" data-hint="Look at the tables beside this exercise." placeholder="write it here" aria-label="Your answer"><button class="tchk" type="button">Check</button><span class="tfb" aria-live="polite"></span></li></ol></div></div></section>
+<div class="leave" role="region" aria-label="Before you leave"><h3>✅ Before you leave</h3><div class="step"><div class="n">1</div><div class="txt"><b>Write</b> your answer to today's question in two sentences: <i>How did Caesar's world move from the Senate house in Rome to the battlefields of Gaul, and which verb forms do we need to tell that story?</i><ol class="typed" style="list-style:none;padding:0;margin:6px 0 0"><li class="sw" data-need="[{&quot;l&quot;: &quot;two full sentences&quot;, &quot;sent&quot;: 2}]"><span class="prompt"></span><textarea class="sbox" rows="3" lang="en" spellcheck="false" placeholder="type your answer here" aria-label="Your answer"></textarea><button class="schk tchk" type="button">Check</button><div class="sfb" aria-live="polite"></div></li></ol></div></div><div class="step"><div class="n">2</div><div class="txt"><b class="big">Click “Mark as done” in Canvas.</b> It is <b>not</b> on this lesson: scroll down <b>below this lesson</b>. At the <b>bottom right</b>, next to <b>Next</b>, click the grey <b>Mark as done</b> button. When the circle turns into a check mark (✓ Done), Canvas has recorded this lesson.</div></div><div class="down" aria-hidden="true">▼ ▼ ▼</div></div>
+</main>
+<footer>Latin 1 (706300) · Semester 2 · Optima Academy Online. Built from the course design files. Images: public-domain and Creative Commons works via Wikimedia Commons (<a href="CREDITS.txt">credits</a>).</footer>
+</div>
+<script>
+(function(){
+function nrm2(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[.,;:!?¡¿"'“”‘’()\[\]\/=+*_-]/g,' ').replace(/j/g,'i').replace(/v/g,'u').replace(/\s+/g,' ').trim();}
+function norm(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[.,;:!?¡¿"'“”‘’()]/g,'').replace(/\s+/g,' ').trim();}
+function hasMac(s){return /[āēīōūȳĀĒĪŌŪ]/.test(s||'');}
+document.addEventListener('click',function(e){
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent='Rēctē! Correct. '+(w2.dataset.why||'');}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Hint: '+w2.dataset.hint):'Not quite. Look again and try another answer.';
+   if(+w2.dataset.tries>=2){var p=w2.querySelector('.forms-panel');if(p)p.classList.add('show')}}
+  fb.classList.add('show');return}
+ var fcd=e.target.closest('.fc');if(fcd){fcd.classList.toggle('flipped');return}
+ var pw=e.target.closest('.ppw');if(pw){pw.closest('.pp').classList.toggle('open');return}
+ var pb=e.target.closest('.pb');if(pb){var pg=pb.closest('.pg');pg.querySelectorAll('.pb').forEach(function(x){x.classList.remove('sel')});pb.classList.add('sel');pg.classList.remove('good','bad');return}
+ var pc=e.target.closest('.ppchk');if(pc){var pp=pc.closest('.pp'),alts=JSON.parse(pp.dataset.ans||'[]'),pick={},gs=pp.querySelectorAll('.pg'),fb=pp.querySelector('.sfb');
+  gs.forEach(function(g){var s=g.querySelector('.pb.sel');pick[g.dataset.g]=s?s.dataset.v:null});
+  if(Object.keys(pick).some(function(k){return !pick[k]})){fb.className='sfb no';fb.textContent='Choose one button in every row first.';return}
+  var best=null,bestN=-1;alts.forEach(function(a){var n=0;Object.keys(pick).forEach(function(k){if(a[k]===undefined||a[k]===pick[k])n++});if(n>bestN){bestN=n;best=a}});
+  var wrong=[];gs.forEach(function(g){var k=g.dataset.g,ok=!best||best[k]===undefined||best[k]===pick[k];g.classList.remove('good','bad');g.classList.add(ok?'good':'bad');if(!ok)wrong.push(g.querySelector('.pgl').textContent.toLowerCase())});
+  pp.dataset.tries=String((+pp.dataset.tries||0)+1);var md=pp.querySelector('.smodel');
+  if(!wrong.length){fb.className='sfb ok';fb.textContent='Rēctē! Every part is right.'+(alts.length>1?' (This form can be read more than one way; yours is one of the right readings.)':'');if(md)md.classList.add('show')}
+  else{fb.className='sfb no';fb.textContent='Not yet. Look again at: '+wrong.join(', ')+'.';}
+  return}
+ var sc=e.target.closest('.schk');if(sc){var sw=sc.closest('.sw'),need=JSON.parse(sw.dataset.need||'[]'),sv=' '+nrm2(sw.querySelector('.sbox').value)+' ',sf=sw.querySelector('.sfb');
+  sw.dataset.tries=String((+sw.dataset.tries||0)+1);
+  if(!sv.trim()){sf.className='sfb no';sf.textContent='Type your answer first.';return}
+  var raw=sw.querySelector('.sbox').value;
+  var miss=need.filter(function(g){
+    if(g.sent){return (raw.split(/[.!?]+/).filter(function(x){return x.trim().split(/\s+/).length>=3}).length)<g.sent}
+    if(g.ord){var at=function(xs){var b=1e9;xs.forEach(function(x){var i=sv.indexOf(' '+nrm2(x)+' ');if(i>=0&&i<b)b=i});return b};var p=g.ord.map(at);for(var q=1;q<p.length;q++){if(p[q-1]>p[q]&&p[q-1]<1e9&&p[q]<1e9)return true}return false}
+    var hits=(g.a||[]).filter(function(x){if(x.charAt(0)==='^'){var t=nrm2(x.slice(1));return (sv.trim()+' ').indexOf(t+' ')===0}return sv.indexOf(' '+nrm2(x)+' ')>=0}).length;
+    return g.min?hits<g.min:hits===0}).map(function(g){return g.l}).filter(function(x,i,z){return z.indexOf(x)===i});
+  var mdl=sw.querySelector('.smodel');
+  if(!miss.length){sf.className='sfb ok';sf.textContent=mdl?'Rēctē! Correct. Compare your answer with the model below.':'Rēctē! Well done.';if(mdl)mdl.classList.add('show')}
+  else{sf.className='sfb no';sf.textContent='Not yet. Check: '+miss.join(', ')+'.'+(+sw.dataset.tries>=2?' The model answer is below; compare it with yours.':' Try again.');
+   if(+sw.dataset.tries>=2&&mdl)mdl.classList.add('show')}
+  return}
+ var c=e.target.closest('.tchk:not(.mchk)');if(c){var li=c.closest('td,li'),inp=li.querySelector('.tbox'),out=li.querySelector('.tfb');
+  var ans=JSON.parse(inp.dataset.answers||'[]'),v=inp.value;li.dataset.tries=String((+li.dataset.tries||0)+1);
+  var hit=ans.find(function(a){return norm(a)===norm(v)});
+  if(hit){out.className='tfb ok';out.textContent='Rēctē! Correct.'+((hasMac(hit)&&!hasMac(v))?' (With its long marks it is written '+hit+'. You do not need to type them.)':'');}
+  else{out.className='tfb no';out.textContent=(+li.dataset.tries>=2&&inp.dataset.hint)?('Hint: '+inp.dataset.hint):'Not yet. Check the ending against the table and try again.';
+   if(+li.dataset.tries>=2){var p2=li.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}
+  return}
+ var fbn=e.target.closest('.forms-btn');if(fbn){var pp=fbn.parentNode.querySelector('.forms-panel');if(pp)pp.classList.toggle('show');return}
+ var m=e.target.closest('.mchk');if(m){var tb=m.closest('.optima-widget'),n=0,t=0;tb.querySelectorAll('select').forEach(function(s){t++;var cell=s.closest('tr').querySelector('td.r');
+   if(s.value===s.dataset.answer){n++;cell.textContent='✓';cell.style.color='#1A6B3D'}else{cell.textContent='✗';cell.style.color='#a0301e'}});
+  var f2=tb.querySelector('.widget-feedback');f2.textContent=n===t?'Rēctē! All '+t+' pairs are right.':(n+' of '+t+' are right. Fix the ones marked ✗.');f2.classList.add('show');return}
+});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('fc')){e.preventDefault();e.target.classList.toggle('flipped');return}});
+document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
+})();
+</script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
+</body></html>
