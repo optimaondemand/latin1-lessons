@@ -1,0 +1,16 @@
+Castra Caesaris (Latin 1 S2, Lesson 1.06) - 3D game assets, compiled 2026-12-21
+Textures (Poly Haven, CC0 1.0, polyhaven.com):
+  grass_diff_1k / grass_nor_gl_1k  "Aerial Grass Rock" (aerial_grass_rock)
+  raked_dirt_diff_1k               "Raked Dirt" (raked_dirt)
+  weathered_planks_diff_1k         "Weathered Planks" (weathered_planks)
+  bark_brown_02_diff_1k            "Bark Brown 02" (bark_brown_02)
+  fabric_leather_02_diff_1k        "Fabric Leather 02" (fabric_leather_02)
+Sound (s2/games/audio), generated with ElevenLabs (Optima account), no speech: castra-ambience.mp3, cornu.mp3, fanfare.mp3 (each right answer),
+  victory.mp3 (finishing), march.mp3 (marching feet), triumph.mp3 (45 s triumphal march, ElevenLabs Music).
+People (lib/people): Microsoft Rocketbox Avatar Library (MIT, see ROCKETBOX-LICENSE.txt), as dressed for hsspanish2 m06,
+  re-dressed in code as legionaries (tunic repainted, armor/helmet/shield/pilum modelled in castra.js); walk and wave clips from lucas.glb (Rocketbox).
+Guide pictures: Luca (course art, s2/img/luca). 3D library: three.js r158 (MIT).
+Everything else (tents, praetorium, palisade, the aquila, horn, bows, map, tower, fires) is modelled in code in lib/castra.js.
+
+aquila.glb: the legion's eagle (design B, laurel wreath). Our own model, sculpted in Blender by script
+(fourday/latin/games/aquila/build_aquila.py) after an AI-generated design render made for this project. No third-party assets.

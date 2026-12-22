@@ -1,0 +1,411 @@
+{
+ "title": "Castra Caesaris",
+ "where": "Latin 1 · Module 1 · Lesson 1.06 · Caesar's camp",
+ "luca": "img/luca/",
+ "audio": {
+  "amb": "games/audio/castra-ambience.mp3",
+  "cornu": "games/audio/cornu.mp3",
+  "fanfare": [
+   "games/audio/fanfare.mp3",
+   "games/audio/fanfare2.mp3",
+   "games/audio/fanfare3.mp3"
+  ],
+  "victory": "games/audio/victory.mp3",
+  "march": "games/audio/march.mp3",
+  "triumph": "games/audio/triumph.mp3"
+ },
+ "stations": [
+  {
+   "id": "aquila",
+   "kind": "aquila",
+   "x": 0,
+   "z": -9,
+   "noun": "exercitus",
+   "label": "the eagle of the legion",
+   "la": "Caesar est dux ___.",
+   "en": "Caesar is the leader of the army.",
+   "ans": "exercitūs",
+   "opts": {
+    "exercitum": "exercitum is the accusative, for a direct object. \"Of the army\" needs the genitive.",
+    "exercituī": "exercituī is the dative, \"to / for the army\". \"Of the army\" needs the genitive."
+   },
+   "why": "\"Of the army\" is the genitive singular: exercitūs.",
+   "react": "The golden eagle of the legion rises into the sky!",
+   "forms": {
+    "head": "exercitus, exercitūs m.",
+    "mean": "army",
+    "rows": [
+     [
+      "nominative",
+      "exercitus",
+      "exercitūs"
+     ],
+     [
+      "genitive",
+      "exercitūs",
+      "exercituum"
+     ],
+     [
+      "dative",
+      "exercituī",
+      "exercitibus"
+     ],
+     [
+      "accusative",
+      "exercitum",
+      "exercitūs"
+     ],
+     [
+      "ablative",
+      "exercitū",
+      "exercitibus"
+     ]
+    ]
+   },
+   "mean": "army"
+  },
+  {
+   "id": "senatus",
+   "kind": "scroll",
+   "x": -7,
+   "z": -11,
+   "noun": "senātus",
+   "label": "the letter from Rome",
+   "la": "___ Caesarem laudat.",
+   "en": "The senate praises Caesar.",
+   "ans": "Senātus",
+   "opts": {
+    "Senātum": "Senātum is the accusative. Here the senate does the praising, so it is the subject.",
+    "Senātuī": "Senātuī is the dative, \"to / for the senate\". The subject needs the nominative."
+   },
+   "why": "The senate is the subject, so it is nominative: senātus.",
+   "react": "The letter unrolls: S P Q R.",
+   "forms": {
+    "head": "senātus, senātūs m.",
+    "mean": "senate",
+    "rows": [
+     [
+      "nominative",
+      "senātus",
+      "senātūs"
+     ],
+     [
+      "genitive",
+      "senātūs",
+      "senātuum"
+     ],
+     [
+      "dative",
+      "senātuī",
+      "senātibus"
+     ],
+     [
+      "accusative",
+      "senātum",
+      "senātūs"
+     ],
+     [
+      "ablative",
+      "senātū",
+      "senātibus"
+     ]
+    ]
+   },
+   "mean": "senate"
+  },
+  {
+   "id": "cornu",
+   "kind": "cornu",
+   "x": 7,
+   "z": -9,
+   "noun": "cornū",
+   "label": "the horn",
+   "la": "Mīles ___ portat.",
+   "en": "The soldier carries the horn.",
+   "ans": "cornū",
+   "opts": {
+    "cornum": "cornū is neuter. Neuter nouns never take -um here: the accusative is the same as the nominative.",
+    "cornua": "cornua is plural, \"horns\". The soldier carries one horn."
+   },
+   "why": "cornū is neuter: the nominative and accusative are the same, cornū.",
+   "react": "The horn sounds across the camp.",
+   "forms": {
+    "head": "cornū, cornūs n.",
+    "mean": "horn",
+    "rows": [
+     [
+      "nominative",
+      "cornū",
+      "cornua"
+     ],
+     [
+      "genitive",
+      "cornūs",
+      "cornuum"
+     ],
+     [
+      "dative",
+      "cornū",
+      "cornibus"
+     ],
+     [
+      "accusative",
+      "cornū",
+      "cornua"
+     ],
+     [
+      "ablative",
+      "cornū",
+      "cornibus"
+     ]
+    ]
+   },
+   "mean": "horn"
+  },
+  {
+   "id": "arcus",
+   "kind": "bows",
+   "x": -15,
+   "z": -1,
+   "noun": "arcus",
+   "label": "the bows",
+   "la": "Mīlitēs ___ habent.",
+   "en": "The soldiers have bows.",
+   "ans": "arcūs",
+   "opts": {
+    "arcum": "arcum is singular, \"a bow\". The soldiers have bows (plural).",
+    "arcuum": "arcuum is the genitive plural, \"of the bows\". The direct object needs the accusative."
+   },
+   "why": "Bows, as the direct object: accusative plural, arcūs.",
+   "react": "An arrow flies into the target.",
+   "forms": {
+    "head": "arcus, arcūs m.",
+    "mean": "bow",
+    "rows": [
+     [
+      "nominative",
+      "arcus",
+      "arcūs"
+     ],
+     [
+      "genitive",
+      "arcūs",
+      "arcuum"
+     ],
+     [
+      "dative",
+      "arcuī",
+      "arcibus"
+     ],
+     [
+      "accusative",
+      "arcum",
+      "arcūs"
+     ],
+     [
+      "ablative",
+      "arcū",
+      "arcibus"
+     ]
+    ]
+   },
+   "mean": "bow"
+  },
+  {
+   "id": "gradus",
+   "kind": "steps",
+   "x": 16,
+   "z": 3,
+   "noun": "gradus",
+   "label": "the rampart steps",
+   "la": "Centuriō mīlitibus ___ mōnstrat.",
+   "en": "The centurion shows the soldiers the steps.",
+   "ans": "gradūs",
+   "opts": {
+    "gradibus": "gradibus is dative or ablative plural. \"The steps\" is what he shows: the direct object.",
+    "graduum": "graduum is the genitive plural, \"of the steps\". He shows the steps themselves."
+   },
+   "why": "The steps are what he shows, so accusative plural: gradūs.",
+   "react": "Torches light up along the rampart.",
+   "forms": {
+    "head": "gradus, gradūs m.",
+    "mean": "step",
+    "rows": [
+     [
+      "nominative",
+      "gradus",
+      "gradūs"
+     ],
+     [
+      "genitive",
+      "gradūs",
+      "graduum"
+     ],
+     [
+      "dative",
+      "graduī",
+      "gradibus"
+     ],
+     [
+      "accusative",
+      "gradum",
+      "gradūs"
+     ],
+     [
+      "ablative",
+      "gradū",
+      "gradibus"
+     ]
+    ]
+   },
+   "mean": "step"
+  },
+  {
+   "id": "portus",
+   "kind": "map",
+   "x": 9,
+   "z": 9,
+   "noun": "portus",
+   "label": "the map of the coast",
+   "la": "Nāvēs in ___ sunt.",
+   "en": "The ships are in the harbor.",
+   "ans": "portū",
+   "opts": {
+    "portum": "portum is the accusative. After in meaning \"in\", Latin uses the ablative.",
+    "portūs": "portūs is the genitive singular or a plural form. After in meaning \"in\", use the ablative singular."
+   },
+   "why": "in + ablative = \"in\": in portū.",
+   "react": "The ships on the map sail into the harbor.",
+   "forms": {
+    "head": "portus, portūs m.",
+    "mean": "harbor",
+    "rows": [
+     [
+      "nominative",
+      "portus",
+      "portūs"
+     ],
+     [
+      "genitive",
+      "portūs",
+      "portuum"
+     ],
+     [
+      "dative",
+      "portuī",
+      "portibus"
+     ],
+     [
+      "accusative",
+      "portum",
+      "portūs"
+     ],
+     [
+      "ablative",
+      "portū",
+      "portibus"
+     ]
+    ]
+   },
+   "mean": "harbor"
+  },
+  {
+   "id": "manus",
+   "kind": "tower",
+   "x": -17,
+   "z": 11,
+   "noun": "manus",
+   "label": "the watchtower",
+   "la": "Gallī ___ parvā castra oppugnant.",
+   "en": "The Gauls attack the camp with a small band.",
+   "ans": "manū",
+   "opts": {
+    "manum": "manum is the accusative. \"With a small band\" is told by the ablative alone, like parvā.",
+    "manūs": "manūs is the genitive or a plural form. Look at parvā: it is ablative singular, and so is its noun."
+   },
+   "why": "\"With a small band\": ablative singular, manū parvā.",
+   "react": "The watch fire blazes: the camp is warned!",
+   "forms": {
+    "head": "manus, manūs f.",
+    "mean": "hand; band of men",
+    "rows": [
+     [
+      "nominative",
+      "manus",
+      "manūs"
+     ],
+     [
+      "genitive",
+      "manūs",
+      "manuum"
+     ],
+     [
+      "dative",
+      "manuī",
+      "manibus"
+     ],
+     [
+      "accusative",
+      "manum",
+      "manūs"
+     ],
+     [
+      "ablative",
+      "manū",
+      "manibus"
+     ]
+    ]
+   },
+   "mean": "hand; band of men"
+  },
+  {
+   "id": "domus",
+   "kind": "fire",
+   "x": -4,
+   "z": 6,
+   "noun": "domus",
+   "label": "the campfire",
+   "la": "Castra sunt ___ mīlitum.",
+   "en": "The camp is the soldiers' home.",
+   "ans": "domus",
+   "opts": {
+    "domum": "domum is the accusative. After sunt the noun matches the subject: nominative.",
+    "domō": "domō is the ablative, \"from / by home\". After sunt use the nominative."
+   },
+   "why": "After sunt the noun is nominative, like the subject: domus.",
+   "react": "The campfire flares up and warms the tents.",
+   "forms": {
+    "head": "domus, domūs f.",
+    "mean": "house, home",
+    "rows": [
+     [
+      "nominative",
+      "domus",
+      "domūs"
+     ],
+     [
+      "genitive",
+      "domūs",
+      "domuum / domōrum"
+     ],
+     [
+      "dative",
+      "domuī / domō",
+      "domibus"
+     ],
+     [
+      "accusative",
+      "domum",
+      "domōs / domūs"
+     ],
+     [
+      "ablative",
+      "domō / domū",
+      "domibus"
+     ]
+    ]
+   },
+   "mean": "house, home"
+  }
+ ]
+}
