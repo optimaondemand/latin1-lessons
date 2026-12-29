@@ -180,6 +180,7 @@ document.addEventListener('click',function(e){
   if(!wrong.length){fb.className='sfb ok';fb.textContent='Rēctē! Every part is right.'+(alts.length>1?' (This form can be read more than one way; yours is one of the right readings.)':'');if(md)md.classList.add('show')}
   else{fb.className='sfb no';fb.textContent='Not yet. Look again at: '+wrong.join(', ')+'.';}
   return}
+ var NEGW=['prevent','prevents','prevented','preventing','stop','stops','stopped','keep','keeps','kept','lest','no','nor','neither','without','refuse','forbids','forbade','block','hinder','bar','may not','must not','should not','let not'];
  var sc=e.target.closest('.schk');if(sc){var sw=sc.closest('.sw'),need=JSON.parse(sw.dataset.need||'[]'),sv=' '+nrm2(sw.querySelector('.sbox').value)+' ',sf=sw.querySelector('.sfb');
   sw.dataset.tries=String((+sw.dataset.tries||0)+1);
   if(!sv.trim()){sf.className='sfb no';sf.textContent='Type your answer first.';return}
@@ -187,9 +188,15 @@ document.addEventListener('click',function(e){
   var miss=need.filter(function(g){
     if(g.sent){return (raw.split(/[.!?]+/).filter(function(x){return x.trim().split(/\s+/).length>=3}).length)<g.sent}
     if(g.ord){var at=function(xs){var b=1e9;xs.forEach(function(x){var i=sv.indexOf(' '+nrm2(x)+' ');if(i>=0&&i<b)b=i});return b};var p=g.ord.map(at);for(var q=1;q<p.length;q++){if(p[q-1]>p[q]&&p[q-1]<1e9&&p[q]<1e9)return true}return false}
-    var hits=(g.a||[]).filter(function(x){if(x.charAt(0)==='^'){var t=nrm2(x.slice(1));return (sv.trim()+' ').indexOf(t+' ')===0}return sv.indexOf(' '+nrm2(x)+' ')>=0}).length;
-    return g.min?hits<g.min:hits===0}).map(function(g){return g.l}).filter(function(x,i,z){return z.indexOf(x)===i});
+    var ga=(g.a||[]);if(ga.indexOf('not')>=0)ga=ga.concat(NEGW);
+    var hits=ga.filter(function(x){if(x.charAt(0)==='^'){var t=nrm2(x.slice(1));return (sv.trim()+' ').indexOf(t+' ')===0}var k=nrm2(x);if(sv.indexOf(' '+k+' ')>=0)return true;if(k.indexOf(' ')>=0||k.length<4)return false;var st=[k+'s',k+'es',k+'ed',k+'d',k+'ing',k.replace(/e$/,'')+'ing',k.replace(/y$/,'ies'),k.replace(/y$/,'ied')];return st.some(function(z){return sv.indexOf(' '+z+' ')>=0})}).length;
+    return g.min?hits<g.min:hits===0});
+  /* David 2026-12-29: a sound translation that leaves out one detail still counts. Only when the answer has four or more key facts, and never the 'not' fact. */
+  var kf=need.filter(function(g){return /^the key fact/.test(g.l||'')}),left='';
+  if(miss.length===1&&kf.length>=4&&/^the key fact/.test(miss[0].l||'')&&(miss[0].a||[]).indexOf('not')<0){left=(miss[0].a||[])[0]||'';miss=[]}
+  miss=miss.map(function(g){return (g.l||'').replace(/^the key fact.*$/,'a key detail of the sentence')}).filter(function(x,i,z){return z.indexOf(x)===i});
   var mdl=sw.querySelector('.smodel');
+  if(left&&!miss.length){sf.className='sfb ok';sf.textContent='Rēctē! Accepted. Your answer leaves out one detail ('+left+'). Compare it with the model below.';if(mdl)mdl.classList.add('show');return}
   if(!miss.length){sf.className='sfb ok';sf.textContent=mdl?'Rēctē! Correct. Compare your answer with the model below.':'Rēctē! Well done.';if(mdl)mdl.classList.add('show')}
   else{sf.className='sfb no';sf.textContent='Not yet. Check: '+miss.join(', ')+'.'+(+sw.dataset.tries>=2?' The model answer is below; compare it with yours.':' Try again.');
    if(+sw.dataset.tries>=2&&mdl)mdl.classList.add('show')}
