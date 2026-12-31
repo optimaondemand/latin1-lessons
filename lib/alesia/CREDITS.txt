@@ -1,0 +1,67 @@
+Obsidio Alesiae (Latin 1 S2, Module 4, Lesson 4.06) - 3D game assets, compiled 2026-12-29. LOCAL BUILD, not published.
+
+THE STORY
+  Caesar, De Bello Gallico 7.68 to 7.89 (52 BCE). Nothing is shown that Caesar does not report. What the scene takes from him:
+  7.69  the town on a high hill, rivers at its foot
+  7.72  a trench twenty feet wide with straight sides; the other works 400 feet behind it; two ditches fifteen feet wide,
+        the inner one filled with water led from the river; rampart and palisade of twelve feet, with breastwork and battlements,
+        and great forked branches ("cervi") jutting out where they join; towers eighty feet apart
+  7.73  five rows of sharpened branches sunk in trenches ("cippi"); pits three feet deep in slanting rows, each with a sharpened
+        stake standing four fingers out, covered with brushwood, eight rows three feet apart ("lilia"); foot-long stakes with
+        iron barbs sunk in the ground everywhere ("stimuli")
+  7.74  a second line of the same works, turned the other way, against the enemy outside
+  7.78  the people of the town (Mandubii) sent out; they came up to the Roman works; Caesar set guards on the rampart and did
+        not receive them. The game shows them standing before the works and nothing more.
+  7.79  the relief army takes a hill outside, not more than a mile from the works
+  7.84 to 7.88  the last attack on the lines, which hold; the relief army scatters
+  7.89  Caesar before the camp; the leaders brought out; Vercingetorix given up; the arms thrown down ("arma proiciuntur")
+  7.23  the Gallic wall: beams laid lengthwise two feet apart, their ends showing in the face with great stones between
+  5.43  houses thatched with straw "in the Gallic way"
+  In the game: wall-walk 2.3 m above the ground, palisade top at 3.55 m (12 Roman feet); ditches 4.4 m wide; towers 23.7 m apart;
+  pit rows 0.89 m apart; stakes 7 cm out of the ground.
+  STAGING THAT IS NOT IN CAESAR (kept as small as possible, please review): the gate in the inner line and the level ground and
+  road in front of it; the thickets on the plain (they hide where figures first appear); Caesar stands (he says he sat);
+  the distances are compressed and the town is drawn large so that it can be read from the Roman lines: the wall of Alesia
+  stands about 235 m from the works on a hill 58 m high, and is drawn 11 m tall with courses about 2.3 m deep (two to three
+  times life size); the trench of twenty feet is 125 m out (Caesar: 400 feet = 118 m, kept); the ridge of the relief army is
+  about 115 m beyond the inner wall (Caesar: within a mile); its standards are drawn large. The corridor between the two
+  lines is 50 m wide. The town gate with two towers, the turf stack, and the baskets are our staging.
+  At the works two legionaries carry baskets of earth to the rampart. They are the approved legionary with shield and javelin
+  laid on the ground beside them (the same pieces of the same figure); the approved digging legionary of the Rhone game was
+  not on the approved cast list for this game, so nobody is shown digging.
+  Hands: the right hand of Vercingetorix and of the chief closes on the sword hilt (finger joints bent in lib/alesia.js at
+  run time until each rests on the hilt, after the method of the Daedalus figure builder).
+
+FIGURES (lib/alesia/*.glb except aquila.glb). Cast approved 2026-12-29.
+  Bodies, skin, eyes and hair: MakeHuman / MPFB community assets, CC0 1.0. Dress and gear modelled by our own script
+  (fourday/latin/games/alesia/build_figure_alesia.py; specs cast-alesia.json and cast-rebuilt.json) in Blender.
+  New: vercingetorix, nobilis (the Gallic chief), senex (the elder of the town).
+  Reused from the Rhone game, rebuilt at higher texture resolution with the same look: caesar, legionarius, centurio, aquilifer,
+  bellator, bellator2, femina, femina2.
+  Walking versions with their skeletons (<name>_rig.glb, same builder with "rig"): caesar, legionarius, bellator, bellator2,
+  vercingetorix, nobilis. Their walk is worked out in lib/alesia.js from the distance travelled (no recorded motion clips).
+  The elder and the four women glide (long dress: a stride tore the elder's long tunic in the checks). centurio and aquilifer stand still.
+  aquila.glb: the legion's eagle, our own model (fourday/latin/games/aquila/build_aquila.py), as in the Latin 1 camp game.
+
+TEXTURES (lib/alesia/tex; all Poly Haven, CC0 1.0, polyhaven.com; all were already on this machine, nothing was downloaded)
+  grass_diff_2k (2048 px), grass_nor_gl_1k   "Aerial Grass Rock"   (2k file from hsspanish2-lessons/lib/m06/tex; normal map as in the camp and Rhone games)
+  raked_dirt_diff_1k                         "Raked Dirt"          (camp and Rhone games)
+  bark_brown_02_diff_1k                      "Bark Brown 02"       (camp and Rhone games)
+  fabric_leather_02_diff_1k                  "Fabric Leather 02"   (camp and Rhone games)
+  rough_wood_diff_1k                         "Rough Wood"          (from hsspanish2-lessons/lib/m08/tex; replaces the blurrier "Weathered Planks" file)
+  thatch_roof_angled_diff_1k                 "Thatch Roof Angled"  (from hsspanish2-lessons/lib/m08/tex; roofs of Alesia, seen from afar)
+  rock_face_diff_1k                          "Rock Face"           (from hsspanish2-lessons/lib/sendero; base of the town wall, seen from afar)
+  Drawn in code: the beam ends and courses of the town wall (2048 x 1024, over "Rock Face"), the brushwood over the pits (1024),
+  leaves (256, far trees and thickets), water ripples (256 normal map), soft glows.
+
+WORLD: all models of the works, the town and the land are our own, built in code in lib/alesia.js (no third-party meshes).
+  Rampart, palisade, towers, gate, tents and fires follow the Rhone game (see its CREDITS for the reconstructions it was modelled on).
+
+SOUND (s2/games/audio). No speech anywhere, no Latin audio.
+  Reused, made for the Latin 1 camp game with ElevenLabs (Optima account): castra-ambience.mp3, cornu.mp3, fanfare.mp3, fanfare2.mp3,
+    fanfare3.mp3, victory.mp3, triumph.mp3.
+  Made for this game in Python from filtered noise and simple tones (fourday/latin/games/alesia/make_sounds.py; no recordings,
+    no ElevenLabs): alesia-wind.mp3, alesia-work.mp3, alesia-horns.mp3, alesia-pila.mp3, alesia-steps.mp3, alesia-drum.mp3,
+    alesia-arms.mp3, alesia-gate.mp3.
+
+Guide pictures: Luca (course art, s2/img/luca). 3D library: three.js r158 (MIT) with its glTF loader.

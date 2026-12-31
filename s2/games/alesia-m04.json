@@ -1,0 +1,673 @@
+{
+ "title": "Obsidiō Alesiae",
+ "where": "Latin 1 · Module 4 · Lesson 4.06 · The Siege of Alesia (52 BCE)",
+ "luca": "img/luca/",
+ "audio": {
+  "amb": "games/audio/alesia-wind.mp3",
+  "camp": "games/audio/castra-ambience.mp3",
+  "ok": [
+   "games/audio/fanfare.mp3",
+   "games/audio/fanfare2.mp3",
+   "games/audio/fanfare3.mp3"
+  ],
+  "cornu": "games/audio/cornu.mp3",
+  "work": "games/audio/alesia-work.mp3",
+  "horns": "games/audio/alesia-horns.mp3",
+  "pila": "games/audio/alesia-pila.mp3",
+  "steps": "games/audio/alesia-steps.mp3",
+  "drum": "games/audio/alesia-drum.mp3",
+  "arms": "games/audio/alesia-arms.mp3",
+  "gate": "games/audio/alesia-gate.mp3",
+  "victory": "games/audio/victory.mp3",
+  "triumph": "games/audio/triumph.mp3"
+ },
+ "stations": [
+  {
+   "id": "adventus",
+   "kind": "adventus",
+   "x": -3.0,
+   "z": 44.5,
+   "stop": 41.2,
+   "reach": 11,
+   "word": "Caesar",
+   "mean": "Caesar comes to Alesia",
+   "label": "Caesar before the town",
+   "ask": "When does it happen, and who does it? Pick the Latin that fits the gap.",
+   "tip": "Read the verb in two steps. <b>Tense:</b> -bā- is the imperfect (was doing); -e- before the ending, with no -bā-, is the future (will do); a new stem with -v- or a long vowel is the perfect (did). <b>Person:</b> -t is one, -nt is more than one. The <b>📖</b> button shows all the forms.",
+   "la": "Caesar cum exercitū ad oppidum ___.",
+   "en": "Caesar came to the town with his army.",
+   "ans": "vēnit",
+   "opts": {
+    "veniet": "veniet is the future: \"he will come\". The English says \"came\": a finished action in the past, the perfect.",
+    "vēnērunt": "vēnērunt is the perfect, but 3rd person plural: \"they came\". The subject is Caesar, one man, so the verb must be singular."
+   },
+   "why": "\"Came\": one man, a finished action. Perfect, 3rd person singular: vēnit.",
+   "react": "The horn sounds. Caesar will not storm the hill: his soldiers begin to raise a rampart.",
+   "forms": {
+    "btn": "See all the forms of veniō",
+    "head": "veniō, venīre, vēnī: to come",
+    "cols": [
+     "",
+     "Present",
+     "Imperfect",
+     "Future",
+     "Perfect"
+    ],
+    "rows": [
+     [
+      "1st person singular",
+      "veniō",
+      "veniēbam",
+      "veniam",
+      "vēnī"
+     ],
+     [
+      "2nd person singular",
+      "venīs",
+      "veniēbās",
+      "veniēs",
+      "vēnistī"
+     ],
+     [
+      "3rd person singular",
+      "venit",
+      "veniēbat",
+      "veniet",
+      "vēnit"
+     ],
+     [
+      "1st person plural",
+      "venīmus",
+      "veniēbāmus",
+      "veniēmus",
+      "vēnimus"
+     ],
+     [
+      "2nd person plural",
+      "venītis",
+      "veniēbātis",
+      "veniētis",
+      "vēnistis"
+     ],
+     [
+      "3rd person plural",
+      "veniunt",
+      "veniēbant",
+      "venient",
+      "vēnērunt"
+     ]
+    ],
+    "note": "veniō has an irregular perfect: vēnī, with a long ē. Only the long mark tells venit (he comes) from vēnit (he came)."
+   }
+  },
+  {
+   "id": "opus",
+   "kind": "opus",
+   "x": -2.6,
+   "z": 30.0,
+   "stop": 21.5,
+   "reach": 11,
+   "word": "centuriō",
+   "mean": "the centurion",
+   "label": "the centurion at the works",
+   "ask": "When does it happen, and who does it? Pick the Latin that fits the gap.",
+   "tip": "Read the verb in two steps. <b>Tense:</b> -bā- is the imperfect (was doing); -e- before the ending, with no -bā-, is the future (will do); a new stem with -v- or a long vowel is the perfect (did). <b>Person:</b> -t is one, -nt is more than one. The <b>📖</b> button shows all the forms.",
+   "la": "Mīlitēs fossam et mūrum ___.",
+   "en": "The soldiers were fortifying the ditch and the wall.",
+   "ans": "mūniēbant",
+   "opts": {
+    "mūnient": "mūnient is the future: \"they will fortify\". The English says \"were fortifying\": that is the imperfect, with -iēbā-.",
+    "mūniēbat": "mūniēbat is the imperfect, but 3rd person singular: \"he was fortifying\". The subject is mīlitēs, more than one soldier."
+   },
+   "why": "\"Were fortifying\": -iēbā- is the imperfect, and -nt is \"they\": mūniēbant.",
+   "react": "The soldiers carry earth to the rampart, and it rises with its palisade to twelve feet, as Caesar says.",
+   "forms": {
+    "btn": "See all the forms of mūniō",
+    "head": "mūniō, mūnīre, mūnīvī: to fortify",
+    "cols": [
+     "",
+     "Present",
+     "Imperfect",
+     "Future",
+     "Perfect"
+    ],
+    "rows": [
+     [
+      "1st person singular",
+      "mūniō",
+      "mūniēbam",
+      "mūniam",
+      "mūnīvī"
+     ],
+     [
+      "2nd person singular",
+      "mūnīs",
+      "mūniēbās",
+      "mūniēs",
+      "mūnīvistī"
+     ],
+     [
+      "3rd person singular",
+      "mūnit",
+      "mūniēbat",
+      "mūniet",
+      "mūnīvit"
+     ],
+     [
+      "1st person plural",
+      "mūnīmus",
+      "mūniēbāmus",
+      "mūniēmus",
+      "mūnīvimus"
+     ],
+     [
+      "2nd person plural",
+      "mūnītis",
+      "mūniēbātis",
+      "mūniētis",
+      "mūnīvistis"
+     ],
+     [
+      "3rd person plural",
+      "mūniunt",
+      "mūniēbant",
+      "mūnient",
+      "mūnīvērunt"
+     ]
+    ],
+    "note": "The sign of the 4th conjugation imperfect is -iēbā-."
+   }
+  },
+  {
+   "id": "vigiles",
+   "kind": "vigiles",
+   "x": 3.2,
+   "z": 0.0,
+   "stop": -3.2,
+   "reach": 10,
+   "word": "mīlitēs",
+   "mean": "the soldiers",
+   "label": "the watch on the wall",
+   "ask": "When does it happen, and who does it? Pick the Latin that fits the gap.",
+   "tip": "Read the verb in two steps. <b>Tense:</b> -bā- is the imperfect (was doing); -e- before the ending, with no -bā-, is the future (will do); a new stem with -v- or a long vowel is the perfect (did). <b>Person:</b> -t is one, -nt is more than one. The <b>📖</b> button shows all the forms.",
+   "la": "Mīlitēs in mūrō nōn ___.",
+   "en": "The soldiers on the wall will not sleep.",
+   "ans": "dormient",
+   "opts": {
+    "dormiunt": "dormiunt is the present: \"they are not sleeping\". Look at the vowel: -iunt is the present, -ient is the future. The English says \"will not sleep\".",
+    "dormiet": "dormiet is the future, but 3rd person singular: \"he will not sleep\". The subject is mīlitēs, more than one soldier."
+   },
+   "why": "\"Will sleep\": the future has -e- before the ending, and -nt is \"they\": dormient.",
+   "react": "The guards go to their posts along the palisade.",
+   "forms": {
+    "btn": "See all the forms of dormiō",
+    "head": "dormiō, dormīre, dormīvī: to sleep",
+    "cols": [
+     "",
+     "Present",
+     "Imperfect",
+     "Future",
+     "Perfect"
+    ],
+    "rows": [
+     [
+      "1st person singular",
+      "dormiō",
+      "dormiēbam",
+      "dormiam",
+      "dormīvī"
+     ],
+     [
+      "2nd person singular",
+      "dormīs",
+      "dormiēbās",
+      "dormiēs",
+      "dormīvistī"
+     ],
+     [
+      "3rd person singular",
+      "dormit",
+      "dormiēbat",
+      "dormiet",
+      "dormīvit"
+     ],
+     [
+      "1st person plural",
+      "dormīmus",
+      "dormiēbāmus",
+      "dormiēmus",
+      "dormīvimus"
+     ],
+     [
+      "2nd person plural",
+      "dormītis",
+      "dormiēbātis",
+      "dormiētis",
+      "dormīvistis"
+     ],
+     [
+      "3rd person plural",
+      "dormiunt",
+      "dormiēbant",
+      "dormient",
+      "dormīvērunt"
+     ]
+    ],
+    "note": "One vowel decides: dormiunt, they sleep; dormient, they will sleep."
+   }
+  },
+  {
+   "id": "fossae",
+   "kind": "fossae",
+   "x": 27.0,
+   "z": -10.0,
+   "stop": -15.0,
+   "reach": 42,
+   "zoom": 17,
+   "word": "fossae",
+   "mean": "the ditches",
+   "label": "the ditches and the hidden traps",
+   "ask": "What does the word stand for, and what is its job? Pick the Latin that fits the gap.",
+   "tip": "Ask two questions. <b>Gender and number</b> come from the noun it stands for. <b>Case</b> comes from its job in its own sentence: possessor, genitive; \"to\" or \"for\", dative; direct object, accusative; after in or cum, ablative. The <b>📖</b> button shows all the forms.",
+   "la": "Fossa magna est. Aqua in ___ est.",
+   "en": "The ditch is large. There is water in it.",
+   "ans": "eā",
+   "opts": {
+    "eō": "eō is ablative singular, but masculine or neuter. \"It\" stands for fossa, and fossa is feminine.",
+    "eam": "eam is feminine singular, but accusative. Here the water is in a place, and in with a place takes the ablative."
+   },
+   "why": "\"It\" is the ditch, fossa: feminine singular. After in, the ablative: eā.",
+   "react": "The cover of brushwood fades away, so that you can see what it hides: pits with sharpened stakes.",
+   "forms": {
+    "btn": "See all the forms of is, ea, id",
+    "head": "is, ea, id: he, she, it; they",
+    "cols": [
+     "",
+     "Masc. sing.",
+     "Fem. sing.",
+     "Neut. sing.",
+     "Masc. pl.",
+     "Fem. pl.",
+     "Neut. pl."
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "is",
+      "ea",
+      "id",
+      "eī",
+      "eae",
+      "ea"
+     ],
+     [
+      "Genitive",
+      "eius",
+      "eius",
+      "eius",
+      "eōrum",
+      "eārum",
+      "eōrum"
+     ],
+     [
+      "Dative",
+      "eī",
+      "eī",
+      "eī",
+      "eīs",
+      "eīs",
+      "eīs"
+     ],
+     [
+      "Accusative",
+      "eum",
+      "eam",
+      "id",
+      "eōs",
+      "eās",
+      "ea"
+     ],
+     [
+      "Ablative",
+      "eō",
+      "eā",
+      "eō",
+      "eīs",
+      "eīs",
+      "eīs"
+     ]
+    ],
+    "note": "The gender and number come from the noun it stands for. Here that noun is fossa, feminine singular."
+   }
+  },
+  {
+   "id": "cives",
+   "kind": "cives",
+   "x": 48.5,
+   "z": -20.6,
+   "stop": -22.6,
+   "reach": 62,
+   "zoom": 9.5,
+   "word": "cīvēs",
+   "mean": "the townspeople",
+   "label": "the people of the town",
+   "ask": "What does the word stand for, and what is its job? Pick the Latin that fits the gap.",
+   "tip": "Ask two questions. <b>Gender and number</b> come from the noun it stands for. <b>Case</b> comes from its job in its own sentence: possessor, genitive; \"to\" or \"for\", dative; direct object, accusative; after in or cum, ablative. The <b>📖</b> button shows all the forms.",
+   "la": "Cīvēs oppidī ad mūrum vēnērunt. Caesar ___ frūmentum nōn dedit.",
+   "en": "The people of the town came to the wall. Caesar did not give them grain.",
+   "ans": "eīs",
+   "opts": {
+    "eōs": "eōs is masculine plural, but accusative: the direct object. Here the grain is the direct object. \"To them\" needs the dative.",
+    "eī": "eī can be dative singular, \"to him\" or \"to her\", or nominative plural, \"they\". Here \"to them\" is needed: more than one person, in the dative."
+   },
+   "why": "\"To them\": cīvēs is plural, and the indirect object is dative: eīs.",
+   "react": "The people of the town come down toward the Roman works and stop. The guards on the rampart do not let them through.",
+   "forms": {
+    "btn": "See all the forms of is, ea, id",
+    "head": "is, ea, id: he, she, it; they",
+    "cols": [
+     "",
+     "Masc. sing.",
+     "Fem. sing.",
+     "Neut. sing.",
+     "Masc. pl.",
+     "Fem. pl.",
+     "Neut. pl."
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "is",
+      "ea",
+      "id",
+      "eī",
+      "eae",
+      "ea"
+     ],
+     [
+      "Genitive",
+      "eius",
+      "eius",
+      "eius",
+      "eōrum",
+      "eārum",
+      "eōrum"
+     ],
+     [
+      "Dative",
+      "eī",
+      "eī",
+      "eī",
+      "eīs",
+      "eīs",
+      "eīs"
+     ],
+     [
+      "Accusative",
+      "eum",
+      "eam",
+      "id",
+      "eōs",
+      "eās",
+      "ea"
+     ],
+     [
+      "Ablative",
+      "eō",
+      "eā",
+      "eō",
+      "eīs",
+      "eīs",
+      "eīs"
+     ]
+    ],
+    "note": "The dative and the ablative plural are the same in all three genders: eīs."
+   }
+  },
+  {
+   "id": "auxilium",
+   "kind": "auxilium",
+   "x": -117.0,
+   "z": -30.0,
+   "stop": -33.5,
+   "reach": 150,
+   "zoom": 10,
+   "word": "auxilium",
+   "mean": "help",
+   "label": "the far hills",
+   "ask": "When does it happen, and who does it? Pick the Latin that fits the gap.",
+   "tip": "Read the verb in two steps. <b>Tense:</b> -bā- is the imperfect (was doing); -e- before the ending, with no -bā-, is the future (will do); a new stem with -v- or a long vowel is the perfect (did). <b>Person:</b> -t is one, -nt is more than one. The <b>📖</b> button shows all the forms.",
+   "la": "Gallī in oppidō cornua ___.",
+   "en": "The Gauls in the town hear the horns. (Help is coming over the far hills.)",
+   "ans": "audiunt",
+   "opts": {
+    "audient": "audient is the future: \"they will hear\". Look at the vowel: -ient is the future, -iunt is the present. The English says \"hear\", now.",
+    "audit": "audit is the present, but 3rd person singular: \"he hears\". The subject is Gallī, more than one."
+   },
+   "why": "\"They hear\", now: the present, 3rd person plural, has -iunt: audiunt.",
+   "react": "Horns sound from the far hills, and the standards of the relief army come over the ridge.",
+   "forms": {
+    "btn": "See all the forms of audiō",
+    "head": "audiō, audīre, audīvī: to hear",
+    "cols": [
+     "",
+     "Present",
+     "Imperfect",
+     "Future",
+     "Perfect"
+    ],
+    "rows": [
+     [
+      "1st person singular",
+      "audiō",
+      "audiēbam",
+      "audiam",
+      "audīvī"
+     ],
+     [
+      "2nd person singular",
+      "audīs",
+      "audiēbās",
+      "audiēs",
+      "audīvistī"
+     ],
+     [
+      "3rd person singular",
+      "audit",
+      "audiēbat",
+      "audiet",
+      "audīvit"
+     ],
+     [
+      "1st person plural",
+      "audīmus",
+      "audiēbāmus",
+      "audiēmus",
+      "audīvimus"
+     ],
+     [
+      "2nd person plural",
+      "audītis",
+      "audiēbātis",
+      "audiētis",
+      "audīvistis"
+     ],
+     [
+      "3rd person plural",
+      "audiunt",
+      "audiēbant",
+      "audient",
+      "audīvērunt"
+     ]
+    ],
+    "note": "audiō is the model verb of the 4th conjugation in your tables."
+   }
+  },
+  {
+   "id": "vallum",
+   "kind": "vallum",
+   "x": 3.2,
+   "z": -40.4,
+   "stop": -41.4,
+   "reach": 12,
+   "word": "mūrus",
+   "mean": "the wall",
+   "label": "the soldiers on the wall",
+   "ask": "What does the word stand for, and what is its job? Pick the Latin that fits the gap.",
+   "tip": "Ask two questions. <b>Gender and number</b> come from the noun it stands for. <b>Case</b> comes from its job in its own sentence: possessor, genitive; \"to\" or \"for\", dative; direct object, accusative; after in or cum, ablative. The <b>📖</b> button shows all the forms.",
+   "la": "Gallī mūrum oppugnant. Mīlitēs Rōmānī ___ custōdiunt.",
+   "en": "The Gauls attack the wall. The Roman soldiers guard it.",
+   "ans": "eum",
+   "opts": {
+    "id": "id is neuter singular. English says \"it\" for a wall, but Latin follows the gender of the noun: mūrus is masculine.",
+    "eōs": "eōs is masculine, but plural: \"them\". There is one wall, mūrum, so the pronoun must be singular."
+   },
+   "why": "\"It\" is the wall, mūrus: masculine singular. As the direct object, accusative: eum.",
+   "react": "The soldiers run to the palisade. Javelins fly, and the Gauls fall back toward the town.",
+   "forms": {
+    "btn": "See all the forms of is, ea, id",
+    "head": "is, ea, id: he, she, it; they",
+    "cols": [
+     "",
+     "Masc. sing.",
+     "Fem. sing.",
+     "Neut. sing.",
+     "Masc. pl.",
+     "Fem. pl.",
+     "Neut. pl."
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "is",
+      "ea",
+      "id",
+      "eī",
+      "eae",
+      "ea"
+     ],
+     [
+      "Genitive",
+      "eius",
+      "eius",
+      "eius",
+      "eōrum",
+      "eārum",
+      "eōrum"
+     ],
+     [
+      "Dative",
+      "eī",
+      "eī",
+      "eī",
+      "eīs",
+      "eīs",
+      "eīs"
+     ],
+     [
+      "Accusative",
+      "eum",
+      "eam",
+      "id",
+      "eōs",
+      "eās",
+      "ea"
+     ],
+     [
+      "Ablative",
+      "eō",
+      "eā",
+      "eō",
+      "eīs",
+      "eīs",
+      "eīs"
+     ]
+    ],
+    "note": "English \"it\" can be eum, eam or id in Latin. The noun decides: mūrus is masculine, so eum."
+   }
+  },
+  {
+   "id": "deditio",
+   "kind": "deditio",
+   "x": 9.4,
+   "z": -86.2,
+   "stop": -93.0,
+   "reach": 14,
+   "word": "Vercingetorix",
+   "mean": "the surrender",
+   "label": "Caesar before the camp",
+   "ask": "What does the word stand for, and what is its job? Pick the Latin that fits the gap.",
+   "tip": "Ask two questions. <b>Gender and number</b> come from the noun it stands for. <b>Case</b> comes from its job in its own sentence: possessor, genitive; \"to\" or \"for\", dative; direct object, accusative; after in or cum, ablative. The <b>📖</b> button shows all the forms.",
+   "la": "Vercingetorix ad Caesarem vēnit. Caesar arma ___ cēpit.",
+   "en": "Vercingetorix came to Caesar. Caesar took his weapons.",
+   "ans": "eius",
+   "opts": {
+    "eōrum": "eōrum is genitive, but plural: \"their\". The weapons belong to one man, Vercingetorix.",
+    "eum": "eum is accusative: \"him\". Caesar did not take him here: he took his weapons. A possessor is in the genitive."
+   },
+   "why": "\"His\": one possessor, in the genitive singular: eius.",
+   "react": "Vercingetorix comes out from the town, stops before Caesar and throws down his sword. His chief and his warriors throw down their arms.",
+   "forms": {
+    "btn": "See all the forms of is, ea, id",
+    "head": "is, ea, id: he, she, it; they",
+    "cols": [
+     "",
+     "Masc. sing.",
+     "Fem. sing.",
+     "Neut. sing.",
+     "Masc. pl.",
+     "Fem. pl.",
+     "Neut. pl."
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "is",
+      "ea",
+      "id",
+      "eī",
+      "eae",
+      "ea"
+     ],
+     [
+      "Genitive",
+      "eius",
+      "eius",
+      "eius",
+      "eōrum",
+      "eārum",
+      "eōrum"
+     ],
+     [
+      "Dative",
+      "eī",
+      "eī",
+      "eī",
+      "eīs",
+      "eīs",
+      "eīs"
+     ],
+     [
+      "Accusative",
+      "eum",
+      "eam",
+      "id",
+      "eōs",
+      "eās",
+      "ea"
+     ],
+     [
+      "Ablative",
+      "eō",
+      "eā",
+      "eō",
+      "eīs",
+      "eīs",
+      "eīs"
+     ]
+    ],
+    "note": "eius is the same in all three genders: his, her, its. It does not change to match the thing owned."
+   }
+  }
+ ]
+}
